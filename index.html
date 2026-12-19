@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="実際に使ってよかったものを正直に紹介する、使ってよかった研究所。ランナーでありドライバーでもある視点からレビューします。">
-<title>使ってよかった研究所｜買ってよかったを、正直に。</title>
+<meta name="description" content="実際に使ってよかったものを正直に紹介する、NEOインコ研究所。">
+<title>NEOインコ研究所｜買ってよかったを、正直に。</title>
 
 <style>
 * {
@@ -46,9 +46,18 @@ nav {
 }
 
 .logo {
-  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
   font-weight: bold;
   letter-spacing: 1px;
+}
+
+.parrot {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
 }
 
 .nav-links {
@@ -248,6 +257,8 @@ footer p { margin-bottom: 8px; }
   header { padding-bottom: 55px; }
   .hero { margin-top: 55px; }
   .nav-links { gap: 12px; font-size: 12px; }
+  .logo { font-size: 18px; }
+  .parrot { width: 42px; height: 42px; }
   .intro, .review-card { padding: 22px; }
   h2 { font-size: 22px; }
   .review-card h3 { font-size: 19px; }
@@ -259,7 +270,63 @@ footer p { margin-bottom: 8px; }
 
 <header>
   <nav>
-    <div class="logo">使ってよかった研究所</div>
+    <div class="logo">
+
+      <!-- インコのイラスト -->
+      <svg class="parrot" viewBox="0 0 100 100"
+           xmlns="http://www.w3.org/2000/svg"
+           role="img" aria-label="かわいい緑色のインコ">
+
+        <!-- 尾 -->
+        <path d="M35 70 L18 94 L42 83 L48 96 L55 76"
+              fill="#5AA66C"/>
+
+        <!-- 体 -->
+        <ellipse cx="49" cy="59" rx="29" ry="32"
+                 fill="#70C77D"/>
+
+        <!-- お腹 -->
+        <ellipse cx="56" cy="67" rx="17" ry="21"
+                 fill="#F5D96B"/>
+
+        <!-- 羽 -->
+        <path d="M28 55 Q12 61 24 80 Q38 87 48 68 Q42 59 28 55"
+              fill="#399B64"/>
+
+        <!-- 頭 -->
+        <circle cx="51" cy="30" r="25"
+                fill="#70C77D"/>
+
+        <!-- 頭の毛 -->
+        <path d="M37 9 Q34 -1 45 7 Q48 -5 55 6 Q65 1 64 13"
+              fill="#399B64"/>
+
+        <!-- ほっぺ -->
+        <circle cx="35" cy="38" r="7"
+                fill="#F2A6A0"/>
+
+        <!-- 目 -->
+        <circle cx="59" cy="27" r="5"
+                fill="#26352F"/>
+        <circle cx="60.5" cy="25.5" r="1.5"
+                fill="white"/>
+
+        <!-- くちばし -->
+        <path d="M73 34 L91 40 L74 47 Q68 42 73 34"
+              fill="#F29A38"/>
+        <path d="M73 47 L84 49 L74 53"
+              fill="#D97728"/>
+
+        <!-- 足 -->
+        <path d="M47 87 L45 94 M57 87 L58 94"
+              stroke="#E78B35" stroke-width="4"
+              stroke-linecap="round"/>
+
+      </svg>
+
+      <span>NEOインコ研究所</span>
+    </div>
+
     <div class="nav-links">
       <a href="#about">研究所について</a>
       <a href="#reviews">レビュー記事</a>
@@ -404,10 +471,10 @@ footer p { margin-bottom: 8px; }
 </main>
 
 <footer>
-  <p><strong>使ってよかった研究所</strong></p>
+  <p><strong>NEOインコ研究所</strong></p>
   <p>買ってよかったを、正直に。</p>
   <p>※当サイトには今後アフィリエイト広告を掲載する場合があります。</p>
-  <p>© 2026 使ってよかった研究所</p>
+  <p>© 2026 NEOインコ研究所</p>
 </footer>
 
 </body>
