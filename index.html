@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="実際に使ってよかったものを正直に紹介する、NEOインコ研究所。">
-<title>NEOインコ研究所｜買ってよかったを、正直に。</title>
+<meta name="description" content="実際にお金を払ってよかった物・体験を正直に紹介する、NEOインコ研究所。">
+<title>NEOインコ研究所｜お金を払ってよかったを、正直に。</title>
 
 <style>
 * {
@@ -233,6 +233,7 @@ h2 {
   margin-top: 20px;
 }
 
+/* フッター */
 footer {
   background: #203b32;
   color: #d7e1db;
@@ -242,6 +243,100 @@ footer {
 }
 
 footer p { margin-bottom: 8px; }
+
+/* インコ増殖ボタン */
+.parrot-zone {
+  padding: 28px 15px 32px;
+  margin-top: 22px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.parrot-zone p {
+  color: #c4d5c8;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.parrot-button {
+  display: inline-block;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 30px;
+  background: #f2d36b;
+  color: #344c3e;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #c4a847;
+  transition: transform 0.15s, box-shadow 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.parrot-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #c4a847;
+}
+
+.parrot-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #c4a847;
+}
+
+.parrot-button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+/* 飛んでいくインコ */
+.flying-parrot {
+  position: fixed;
+  z-index: 9999;
+  bottom: 75px;
+  width: 52px;
+  height: 52px;
+  pointer-events: none;
+  animation: parrotFly var(--fly-duration) ease-in forwards;
+  will-change: transform, opacity;
+}
+
+.flying-parrot svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@keyframes parrotFly {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(0.65);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+    transform: translate(0, -12vh) rotate(-8deg) scale(1);
+  }
+  45% {
+    transform: translate(
+      calc(var(--fly-x) * 0.45),
+      -50vh
+    ) rotate(var(--fly-rotate)) scale(1.05);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--fly-x), -115vh)
+      rotate(var(--fly-rotate)) scale(0.8);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .flying-parrot {
+    animation-duration: 1.5s !important;
+  }
+}
 
 @media (min-width: 700px) {
   .review-card {
@@ -277,51 +372,31 @@ footer p { margin-bottom: 8px; }
            xmlns="http://www.w3.org/2000/svg"
            role="img" aria-label="かわいい緑色のインコ">
 
-        <!-- 尾 -->
         <path d="M35 70 L18 94 L42 83 L48 96 L55 76"
               fill="#5AA66C"/>
-
-        <!-- 体 -->
         <ellipse cx="49" cy="59" rx="29" ry="32"
                  fill="#70C77D"/>
-
-        <!-- お腹 -->
         <ellipse cx="56" cy="67" rx="17" ry="21"
                  fill="#F5D96B"/>
-
-        <!-- 羽 -->
         <path d="M28 55 Q12 61 24 80 Q38 87 48 68 Q42 59 28 55"
               fill="#399B64"/>
-
-        <!-- 頭 -->
         <circle cx="51" cy="30" r="25"
                 fill="#70C77D"/>
-
-        <!-- 頭の毛 -->
         <path d="M37 9 Q34 -1 45 7 Q48 -5 55 6 Q65 1 64 13"
               fill="#399B64"/>
-
-        <!-- ほっぺ -->
         <circle cx="35" cy="38" r="7"
                 fill="#F2A6A0"/>
-
-        <!-- 目 -->
         <circle cx="59" cy="27" r="5"
                 fill="#26352F"/>
         <circle cx="60.5" cy="25.5" r="1.5"
                 fill="white"/>
-
-        <!-- くちばし -->
         <path d="M73 34 L91 40 L74 47 Q68 42 73 34"
               fill="#F29A38"/>
         <path d="M73 47 L84 49 L74 53"
               fill="#D97728"/>
-
-        <!-- 足 -->
         <path d="M47 87 L45 94 M57 87 L58 94"
               stroke="#E78B35" stroke-width="4"
               stroke-linecap="round"/>
-
       </svg>
 
       <span>NEOインコ研究所</span>
@@ -335,9 +410,9 @@ footer p { margin-bottom: 8px; }
 
   <div class="hero">
     <div class="eyebrow">HONEST REVIEW LABORATORY</div>
-    <h1>買ってよかったを、<br>正直に。</h1>
+    <h1>お金を払ってよかったを、<br>正直に。</h1>
     <p>
-      実際に使ってみて、本当に良かったものだけを紹介する小さな研究所。
+      実際にお金を払って体験してみて、本当に良かった物・体験を紹介する小さな研究所。
       使う人の目線で、飾らず、正直にレビューします。
     </p>
     <a class="hero-button" href="#reviews">レビューを読む →</a>
@@ -350,7 +425,7 @@ footer p { margin-bottom: 8px; }
   <div class="section-label">ABOUT THIS LAB</div>
   <h2>この研究所について</h2>
   <p>
-    このサイトでは、実際に自分で使ってよかった商品を中心に紹介しています。
+    このサイトでは、実際に自分でお金を払ってよかった物や体験を中心に紹介しています。
     良いところも、気になるところも、できるだけ正直に。
   </p>
   <p>
@@ -358,7 +433,7 @@ footer p { margin-bottom: 8px; }
     だからこそ、走る人の気持ちだけでなく、運転する人から見た視点も大切にしています。
   </p>
   <div class="point">
-    「自分で使ってよかった」と思えるものを、誰かの暮らしにも。
+    「お金を払ってよかった」と思える物・体験を、誰かの暮らしにも。
   </div>
 </section>
 
@@ -472,10 +547,135 @@ footer p { margin-bottom: 8px; }
 
 <footer>
   <p><strong>NEOインコ研究所</strong></p>
-  <p>買ってよかったを、正直に。</p>
+  <p>お金を払ってよかったを、正直に。</p>
   <p>※当サイトには今後アフィリエイト広告を掲載する場合があります。</p>
+
+  <!-- インコ増殖コーナー -->
+  <div class="parrot-zone">
+    <p>研究所からインコたちを空へ放とう！</p>
+    <button class="parrot-button" id="parrotButton" type="button">
+      🦜 インコ増殖ボタン 🦜
+    </button>
+  </div>
+
   <p>© 2026 NEOインコ研究所</p>
 </footer>
+
+<script>
+// インコの色の組み合わせ
+const parrotColors = [
+  { body: "#70C77D", wing: "#399B64", belly: "#F5D96B" },
+  { body: "#FFD45C", wing: "#F29A38", belly: "#FFF0B0" },
+  { body: "#62BDEB", wing: "#3187C5", belly: "#D8F3FF" },
+  { body: "#F48AB5", wing: "#D95791", belly: "#FFE0EC" },
+  { body: "#B69BEA", wing: "#8061C5", belly: "#E8DDFF" },
+  { body: "#FFAA62", wing: "#E87535", belly: "#FFE0A8" },
+  { body: "#62D1BD", wing: "#279D8B", belly: "#D9FFF4" },
+  { body: "#E6E6E6", wing: "#A8B4BD", belly: "#FFFFFF" }
+];
+
+// インコのSVGを作成
+function createParrot(color) {
+  return `
+    <svg viewBox="0 0 100 100"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+
+      <!-- 尾 -->
+      <path d="M35 68 L18 95 L42 83 L49 97 L56 74"
+            fill="${color.wing}"/>
+
+      <!-- 体 -->
+      <ellipse cx="49" cy="59" rx="29" ry="32"
+               fill="${color.body}"/>
+
+      <!-- お腹 -->
+      <ellipse cx="56" cy="68" rx="17" ry="21"
+               fill="${color.belly}"/>
+
+      <!-- 羽 -->
+      <path d="M28 55 Q12 61 24 80 Q38 87 48 68 Q42 59 28 55"
+            fill="${color.wing}"/>
+
+      <!-- 頭 -->
+      <circle cx="51" cy="30" r="25"
+              fill="${color.body}"/>
+
+      <!-- 頭の毛 -->
+      <path d="M37 9 Q34 -1 45 7 Q48 -5 55 6 Q65 1 64 13"
+            fill="${color.wing}"/>
+
+      <!-- ほっぺ -->
+      <circle cx="35" cy="38" r="7"
+              fill="#F2A6A0"/>
+
+      <!-- 目 -->
+      <circle cx="59" cy="27" r="5"
+              fill="#26352F"/>
+      <circle cx="60.5" cy="25.5" r="1.5"
+              fill="white"/>
+
+      <!-- くちばし -->
+      <path d="M73 34 L91 40 L74 47 Q68 42 73 34"
+            fill="#F29A38"/>
+      <path d="M73 47 L84 49 L74 53"
+            fill="#D97728"/>
+
+      <!-- 足 -->
+      <path d="M47 87 L45 94 M57 87 L58 94"
+            stroke="#E78B35"
+            stroke-width="4"
+            stroke-linecap="round"/>
+    </svg>
+  `;
+}
+
+// インコ増殖ボタン
+document.getElementById("parrotButton").addEventListener("click", function() {
+
+  // 色をランダムに選ぶ
+  const color = parrotColors[
+    Math.floor(Math.random() * parrotColors.length)
+  ];
+
+  // 飛ぶ方向をランダムに選ぶ
+  // 左上・真上・右上
+  const directions = [-1, 0, 1];
+  const direction = directions[
+    Math.floor(Math.random() * directions.length)
+  ];
+
+  // 飛ぶ距離と角度
+  const flyDistance = direction * (180 + Math.random() * 260);
+  const flyRotate = (Math.random() * 50 - 25) + direction * 25;
+
+  // インコを作成
+  const bird = document.createElement("div");
+  bird.className = "flying-parrot";
+  bird.innerHTML = createParrot(color);
+
+  // ボタンの位置を飛行開始地点にする
+  const buttonRect = this.getBoundingClientRect();
+  const startX = buttonRect.left + buttonRect.width / 2 - 26;
+
+  bird.style.left = startX + "px";
+  bird.style.setProperty("--fly-x", flyDistance + "px");
+  bird.style.setProperty("--fly-rotate", flyRotate + "deg");
+
+  // 飛ぶ速さも少しずつ変える
+  const duration = 2.2 + Math.random() * 1.2;
+  bird.style.setProperty("--fly-duration", duration + "s");
+
+  // 画面に追加
+  document.body.appendChild(bird);
+
+  // 飛び終わったら削除
+  bird.addEventListener("animationend", function() {
+    bird.remove();
+  }, { once: true });
+
+});
+</script>
 
 </body>
 </html>
