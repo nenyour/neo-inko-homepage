@@ -4,117 +4,411 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>使ってよかった研究所</title>
+<meta name="description" content="実際に使ってよかったものを正直に紹介する、使ってよかった研究所。ランナーでありドライバーでもある視点からレビューします。">
+<title>使ってよかった研究所｜買ってよかったを、正直に。</title>
+
 <style>
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
+
+html { scroll-behavior: smooth; }
+
 body {
-  margin: 0;
-  font-family: sans-serif;
-  background: #f5f5f2;
-  color: #333;
-  line-height: 1.8;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    "Hiragino Kaku Gothic ProN", sans-serif;
+  background: #f5f5f0;
+  color: #26352f;
+  line-height: 1.9;
 }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
 header {
-  background: #263c35;
+  background: linear-gradient(135deg, #203b32, #456451);
   color: white;
-  text-align: center;
-  padding: 38px 16px;
+  padding: 22px 20px 75px;
 }
-header h1 {
-  margin: 0;
-  font-size: 28px;
+
+nav {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
-header p {
-  margin: 8px 0 0;
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
-main {
-  max-width: 760px;
-  margin: 30px auto;
-  padding: 0 16px;
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+  color: #d7e1db;
 }
-.intro, article {
-  background: white;
-  padding: 24px;
-  border-radius: 12px;
-  margin-bottom: 24px;
+
+.hero {
+  max-width: 1000px;
+  margin: 75px auto 0;
 }
-h2 {
-  color: #263c35;
+
+.eyebrow {
+  color: #b7c9b9;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
 }
-article h2 {
-  margin-top: 0;
+
+.hero h1 {
+  font-size: clamp(32px, 7vw, 54px);
+  line-height: 1.4;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
 }
-.tag {
+
+.hero p {
+  color: #e0e9e2;
+  font-size: 15px;
+  max-width: 620px;
+}
+
+.hero-button {
   display: inline-block;
-  background: #e7eee9;
-  color: #315344;
-  padding: 3px 12px;
-  border-radius: 20px;
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: 1px solid #d7e1db;
+  border-radius: 30px;
   font-size: 13px;
 }
-footer {
+
+main {
+  max-width: 900px;
+  margin: -25px auto 0;
+  padding: 0 18px 70px;
+  position: relative;
+}
+
+.intro, .review-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 30px rgba(30,50,40,0.06);
+}
+
+.intro {
+  margin-bottom: 65px;
+}
+
+.section-label, .review-number {
+  color: #829783;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.intro p, .review-card p {
+  font-size: 14px;
+  color: #59665f;
+  margin-bottom: 15px;
+}
+
+.point {
+  margin-top: 22px;
+  padding: 17px;
+  background: #f0f4ee;
+  border-left: 3px solid #829783;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.reviews-title {
+  margin-bottom: 25px;
+}
+
+.review-card h3 {
+  font-size: 21px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  background: #f0f0eb;
+}
+
+.product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-image.nipple img {
+  object-position: left center;
+}
+
+.product-image.light img {
+  object-position: right center;
+}
+
+.review-card h4 {
+  font-size: 15px;
+  margin: 24px 0 10px;
+  color: #344c3e;
+}
+
+.review-card ul {
+  padding-left: 20px;
+  color: #59665f;
+  font-size: 14px;
+}
+
+.review-card li {
+  margin-bottom: 7px;
+}
+
+.price-message {
+  background: #203b32;
+  color: white;
+  border-radius: 12px;
+  padding: 25px 20px;
+  margin: 25px 0;
   text-align: center;
-  padding: 25px;
-  color: #777;
+}
+
+.price-message .small {
+  color: #c4d5c8;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.price-message strong {
+  display: block;
+  font-size: clamp(22px, 5vw, 30px);
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.price-message span {
   font-size: 13px;
+  color: #e0e9e2;
+}
+
+.note {
+  font-size: 12px !important;
+  color: #879189 !important;
+  border-top: 1px solid #edf0eb;
+  padding-top: 15px;
+  margin-top: 20px;
+}
+
+footer {
+  background: #203b32;
+  color: #d7e1db;
+  text-align: center;
+  padding: 35px 20px;
+  font-size: 12px;
+}
+
+footer p { margin-bottom: 8px; }
+
+@media (min-width: 700px) {
+  .review-card {
+    padding: 38px;
+  }
+
+  .product-image {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 600px) {
+  header { padding-bottom: 55px; }
+  .hero { margin-top: 55px; }
+  .nav-links { gap: 12px; font-size: 12px; }
+  .intro, .review-card { padding: 22px; }
+  h2 { font-size: 22px; }
+  .review-card h3 { font-size: 19px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <h1>使ってよかった研究所</h1>
-  <p>買ってよかったを、正直に。</p>
+  <nav>
+    <div class="logo">使ってよかった研究所</div>
+    <div class="nav-links">
+      <a href="#about">研究所について</a>
+      <a href="#reviews">レビュー記事</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="eyebrow">HONEST REVIEW LABORATORY</div>
+    <h1>買ってよかったを、<br>正直に。</h1>
+    <p>
+      実際に使ってみて、本当に良かったものだけを紹介する小さな研究所。
+      使う人の目線で、飾らず、正直にレビューします。
+    </p>
+    <a class="hero-button" href="#reviews">レビューを読む →</a>
+  </div>
 </header>
 
 <main>
-  <section class="intro">
-    <h2>この研究所について</h2>
-    <p>
-      実際に使ってよかったものを、
-      自分の体験をもとに正直に紹介するブログです。
-    </p>
-    <p>
-      良いところも気になるところも、
-      飾らずにお伝えします。
-    </p>
-  </section>
 
-  <article>
-    <span class="tag">ランニング用品</span>
-    <h2>長距離ランニングの擦れ対策にニップレスを使ってみた</h2>
+<section class="intro" id="about">
+  <div class="section-label">ABOUT THIS LAB</div>
+  <h2>この研究所について</h2>
+  <p>
+    このサイトでは、実際に自分で使ってよかった商品を中心に紹介しています。
+    良いところも、気になるところも、できるだけ正直に。
+  </p>
+  <p>
+    私はランニングを楽しむランナーであり、普段は車を運転するドライバーでもあります。
+    だからこそ、走る人の気持ちだけでなく、運転する人から見た視点も大切にしています。
+  </p>
+  <div class="point">
+    「自分で使ってよかった」と思えるものを、誰かの暮らしにも。
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="reviews-title">
+    <div class="section-label">OUR REVIEWS</div>
+    <h2>研究員のおすすめレビュー</h2>
+  </div>
+
+  <article class="review-card">
+    <div class="review-number">REVIEW 01 / RUNNING</div>
+    <h3>長距離ランニングの擦れ対策にニップレスを使ってみた</h3>
+
+    <div class="product-image nipple">
+      <img src="review-items.png"
+           alt="ニップレスの商品イメージ"
+           loading="lazy">
+    </div>
+
     <p>
-      長い距離を走ると、ウェアと肌が擦れて
-      痛くなることがあります。
+      長い距離を走るとき、意外と悩まされるのがウェアによる擦れ。
+      私の場合、冬場の乾燥した時期に20km以上走ると、
+      乳首が擦れて出血してしまうことがありました。
     </p>
+
     <p>
-      私も20km以上走ったときに、
-      乳首が擦れて出血してしまった経験があります。
+      そこで使ってみたのがニップレスです。
+      ランニング前に貼っておくだけで擦れが軽減され、
+      以前より安心して走れるようになりました。
     </p>
-    <p>
-      そこで試したのがニップレスです。
-      走る前に貼っておくことで擦れが軽減され、
-      安心してランニングを楽しめるようになりました。
-    </p>
-    <h3>使ってみた感想</h3>
+
+    <h4>実際に使ってよかったところ</h4>
     <ul>
       <li>長距離ランニング中の擦れ対策になった</li>
       <li>走っている間の不安が減った</li>
-      <li>長距離を走るときの心強い味方になった</li>
+      <li>手軽に使えて、ランニングに集中しやすくなった</li>
     </ul>
+
+    <h4>使ってみた感想</h4>
     <p>
-      個人的には、もっと早く試しておけばよかったと思えるアイテムです。
+      もっと早く使えばよかったと思えるアイテムでした。
+      長距離を走るときの心強い味方になっています。
     </p>
   </article>
+
+  <article class="review-card">
+    <div class="review-number">REVIEW 02 / NIGHT RUNNING</div>
+    <h3>約2cmの小さなライト。夜のランニングに安心をプラス。</h3>
+
+    <div class="product-image light">
+      <img src="review-items.png"
+           alt="LEDクリップライトの商品イメージ"
+           loading="lazy">
+    </div>
+
+    <p>
+      夜間や暗い時間帯にランニングをするとき、
+      私が気をつけているのが車からの視認性です。
+    </p>
+
+    <p>
+      私自身、ランナーであると同時にドライバーでもあります。
+      車を運転する立場から考えると、暗い道でランナーに気づくのは
+      簡単ではないと感じることがあります。
+    </p>
+
+    <p>
+      だからこそ、自分が走るときには、
+      車のドライバーに自分の存在を知らせる工夫をしたい。
+      そんな思いから使っているのが、クリップ式の小さなライトです。
+    </p>
+
+    <div class="price-message">
+      <div class="small">A LITTLE LIGHT, A LITTLE PEACE OF MIND</div>
+      <strong>約1,500円で、安心をひとつ身につける。</strong>
+      <span>「1,500円で命を買えるなら安い」くらいの気持ちで。</span>
+    </div>
+
+    <h4>このライトの特徴</h4>
+    <ul>
+      <li>約2cmほどのコンパクトなサイズ</li>
+      <li>白く光るライト</li>
+      <li>明るさは2段階で切り替え可能</li>
+      <li>常時点灯モードと点滅モードを搭載</li>
+      <li>充電式で、USB Type-Cに対応</li>
+      <li>クリップ式なのでウェアなどに取り付けられる</li>
+    </ul>
+
+    <h4>実際に使ってみて</h4>
+    <p>
+      小さくて邪魔になりにくく、明るさや点灯モードを選べるところが気に入っています。
+      USB Type-Cで充電できるのも便利。
+      今のところ、使い勝手は結構いい感じです。
+    </p>
+
+    <p>
+      ドライバーの気持ちも分かるからこそ、
+      夜道を走るときには自分の存在を少しでも見つけてもらいやすくしたい。
+      そんな思いで、これからも使っていきたいアイテムです。
+    </p>
+
+    <p class="note">
+      ※価格は購入時の記憶に基づく約1,500円という目安です。
+      ライトだけで事故を防げるわけではありません。
+      反射材や明るい服装も組み合わせ、交通状況に十分注意して走りましょう。
+    </p>
+  </article>
+</section>
+
 </main>
 
 <footer>
-  <p>使ってよかった研究所</p>
+  <p><strong>使ってよかった研究所</strong></p>
+  <p>買ってよかったを、正直に。</p>
   <p>※当サイトには今後アフィリエイト広告を掲載する場合があります。</p>
+  <p>© 2026 使ってよかった研究所</p>
 </footer>
 
 </body>
 </html>
-<!-- GitHub Pages update -->
