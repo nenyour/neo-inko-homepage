@@ -233,6 +233,29 @@ h2 {
   margin-top: 20px;
 }
 
+/* バンジージャンプのイラスト */
+.bungee-illustration {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  background: #dcebe5;
+}
+
+.bungee-illustration svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bungee-caption {
+  font-size: 11px !important;
+  color: #879189 !important;
+  text-align: center;
+  margin-top: -12px;
+  margin-bottom: 20px !important;
+}
+
 /* フッター */
 footer {
   background: #203b32;
@@ -292,8 +315,8 @@ footer p { margin-bottom: 8px; }
   position: fixed;
   z-index: 9999;
   bottom: 75px;
-  width: 52px;
-  height: 52px;
+  width: 58px;
+  height: 58px;
   pointer-events: none;
   animation: parrotFly var(--fly-duration) ease-in forwards;
   will-change: transform, opacity;
@@ -303,6 +326,22 @@ footer p { margin-bottom: 8px; }
   width: 100%;
   height: 100%;
   overflow: visible;
+}
+
+/* 翼の羽ばたき */
+.parrot-wing {
+  transform-box: fill-box;
+  transform-origin: 50% 20%;
+  animation: wingFlap 0.22s ease-in-out infinite alternate;
+}
+
+@keyframes wingFlap {
+  from {
+    transform: rotate(-18deg) scaleY(0.85);
+  }
+  to {
+    transform: rotate(22deg) scaleY(1.12);
+  }
 }
 
 @keyframes parrotFly {
@@ -336,6 +375,9 @@ footer p { margin-bottom: 8px; }
   .flying-parrot {
     animation-duration: 1.5s !important;
   }
+  .parrot-wing {
+    animation-duration: 0.5s;
+  }
 }
 
 @media (min-width: 700px) {
@@ -367,7 +409,7 @@ footer p { margin-bottom: 8px; }
   <nav>
     <div class="logo">
 
-      <!-- インコのイラスト -->
+      <!-- ヘッダーのインコ -->
       <svg class="parrot" viewBox="0 0 100 100"
            xmlns="http://www.w3.org/2000/svg"
            role="img" aria-label="かわいい緑色のインコ">
@@ -443,6 +485,7 @@ footer p { margin-bottom: 8px; }
     <h2>研究員のおすすめレビュー</h2>
   </div>
 
+  <!-- REVIEW 01 -->
   <article class="review-card">
     <div class="review-number">REVIEW 01 / RUNNING</div>
     <h3>長距離ランニングの擦れ対策にニップレスを使ってみた</h3>
@@ -479,6 +522,7 @@ footer p { margin-bottom: 8px; }
     </p>
   </article>
 
+  <!-- REVIEW 02 -->
   <article class="review-card">
     <div class="review-number">REVIEW 02 / NIGHT RUNNING</div>
     <h3>約2cmの小さなライト。夜のランニングに安心をプラス。</h3>
@@ -541,6 +585,215 @@ footer p { margin-bottom: 8px; }
       反射材や明るい服装も組み合わせ、交通状況に十分注意して走りましょう。
     </p>
   </article>
+
+  <!-- REVIEW 03 -->
+  <article class="review-card">
+    <div class="review-number">REVIEW 03 / EXPERIENCE</div>
+    <h3>恐怖の先にある達成感。人生観が変わるバンジージャンプ。</h3>
+
+    <!-- 竜神大吊橋をイメージしたオリジナルイラスト -->
+    <div class="bungee-illustration">
+      <svg viewBox="0 0 800 470"
+           xmlns="http://www.w3.org/2000/svg"
+           role="img"
+           aria-label="竜神大吊橋をイメージした橋からバンジージャンプをする人物のイラスト">
+
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9dd4df"/>
+            <stop offset="100%" stop-color="#e6f1df"/>
+          </linearGradient>
+          <linearGradient id="cliff" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#739b76"/>
+            <stop offset="100%" stop-color="#365d48"/>
+          </linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8dc5c2"/>
+            <stop offset="100%" stop-color="#438b91"/>
+          </linearGradient>
+        </defs>
+
+        <!-- 空 -->
+        <rect width="800" height="470" fill="url(#sky)"/>
+
+        <!-- 雲 -->
+        <g fill="#ffffff" opacity="0.75">
+          <ellipse cx="150" cy="85" rx="65" ry="20"/>
+          <ellipse cx="195" cy="78" rx="42" ry="25"/>
+          <ellipse cx="115" cy="78" rx="35" ry="18"/>
+          <ellipse cx="630" cy="65" rx="60" ry="18"/>
+          <ellipse cx="670" cy="57" rx="38" ry="23"/>
+        </g>
+
+        <!-- 遠くの山 -->
+        <path d="M0 230 L120 130 L230 220 L340 125 L470 230
+                 L590 135 L800 235 L800 470 L0 470 Z"
+              fill="#8eb5a0"/>
+
+        <!-- 渓谷 -->
+        <path d="M0 205 L115 170 L195 245 L245 470 L0 470 Z"
+              fill="url(#cliff)"/>
+        <path d="M800 190 L690 155 L620 250 L560 470 L800 470 Z"
+              fill="url(#cliff)"/>
+
+        <!-- 木々 -->
+        <g fill="#376b4b">
+          <path d="M25 220 L50 145 L75 220 Z"/>
+          <path d="M70 235 L100 145 L130 235 Z"/>
+          <path d="M135 240 L165 165 L195 240 Z"/>
+          <path d="M650 235 L680 150 L710 235 Z"/>
+          <path d="M710 220 L740 135 L770 220 Z"/>
+          <path d="M755 245 L780 170 L800 245 Z"/>
+        </g>
+
+        <!-- 谷底の川 -->
+        <path d="M250 470 Q400 350 550 470 Z" fill="url(#water)"/>
+        <path d="M340 438 Q400 420 470 442"
+              fill="none" stroke="#c7eeea" stroke-width="5"
+              stroke-linecap="round" opacity="0.7"/>
+
+        <!-- 橋のケーブル -->
+        <path d="M0 120 Q400 170 800 120"
+              fill="none" stroke="#485b5b" stroke-width="5"/>
+
+        <!-- 橋の主塔 -->
+        <g fill="#60736f">
+          <rect x="130" y="80" width="17" height="220" rx="3"/>
+          <rect x="650" y="80" width="17" height="220" rx="3"/>
+        </g>
+
+        <!-- 吊り橋の支柱 -->
+        <g stroke="#536b65" stroke-width="3">
+          <path d="M140 120 L140 285"/>
+          <path d="M225 130 L225 290"/>
+          <path d="M310 140 L310 295"/>
+          <path d="M395 145 L395 300"/>
+          <path d="M480 140 L480 295"/>
+          <path d="M565 130 L565 290"/>
+          <path d="M660 120 L660 285"/>
+        </g>
+
+        <!-- 橋の床 -->
+        <path d="M0 280 Q400 305 800 280"
+              fill="none" stroke="#344c45" stroke-width="15"/>
+        <path d="M0 270 Q400 295 800 270"
+              fill="none" stroke="#a6b8aa" stroke-width="5"/>
+
+        <!-- 橋の柵 -->
+        <path d="M0 230 Q400 255 800 230"
+              fill="none" stroke="#526c62" stroke-width="5"/>
+        <g stroke="#526c62" stroke-width="4">
+          <path d="M40 232 L40 280"/>
+          <path d="M90 235 L90 283"/>
+          <path d="M180 240 L180 286"/>
+          <path d="M270 246 L270 292"/>
+          <path d="M360 249 L360 296"/>
+          <path d="M450 249 L450 296"/>
+          <path d="M540 245 L540 292"/>
+          <path d="M630 239 L630 285"/>
+          <path d="M720 234 L720 282"/>
+          <path d="M770 231 L770 279"/>
+        </g>
+
+        <!-- ジャンプ地点の人物 -->
+        <g transform="translate(385 220)">
+          <circle cx="0" cy="0" r="8" fill="#293a36"/>
+          <path d="M0 9 L0 35 M0 17 L-15 30 M0 17 L15 30
+                   M0 35 L-12 52 M0 35 L12 52"
+                fill="none" stroke="#293a36" stroke-width="7"
+                stroke-linecap="round"/>
+        </g>
+
+        <!-- バンジーロープ -->
+        <path d="M385 272 Q370 320 390 365 Q405 395 400 430"
+              fill="none" stroke="#f5f0d8" stroke-width="5"
+              stroke-linecap="round"/>
+
+        <!-- ジャンプ中の人物 -->
+        <g transform="translate(400 365) rotate(18)">
+          <circle cx="0" cy="-23" r="13" fill="#e9b68d"/>
+          <path d="M-12 -27 Q-7 -43 8 -35 Q17 -29 12 -20"
+                fill="#35433b"/>
+          <path d="M-11 -9 Q0 -16 12 -8 L15 24 L-13 24 Z"
+                fill="#e8a34e"/>
+          <path d="M-8 -5 L-28 -22 M9 -5 L28 -22"
+                fill="none" stroke="#e9b68d" stroke-width="8"
+                stroke-linecap="round"/>
+          <path d="M-8 22 L-24 48 M9 22 L28 43"
+                fill="none" stroke="#344c68" stroke-width="9"
+                stroke-linecap="round"/>
+          <path d="M-12 -7 L12 -7 L10 17 L-10 17 Z"
+                fill="none" stroke="#f5f0d8" stroke-width="4"/>
+          <path d="M-8 -9 L8 20 M8 -9 L-8 20"
+                fill="none" stroke="#f5f0d8" stroke-width="3"/>
+          <circle cx="0" cy="-11" r="4" fill="#d7d7d0"/>
+        </g>
+
+        <!-- 風のライン -->
+        <g stroke="#ffffff" stroke-width="3"
+           opacity="0.7" stroke-linecap="round">
+          <path d="M455 345 L480 335"/>
+          <path d="M450 365 L475 355"/>
+          <path d="M440 390 L460 382"/>
+        </g>
+
+        <!-- イラストタイトル -->
+        <rect x="22" y="22" width="300" height="42"
+              rx="21" fill="#203b32" opacity="0.88"/>
+        <text x="172" y="49" font-size="17"
+              text-anchor="middle" fill="#ffffff"
+              font-weight="bold">
+          THE BUNGEE JUMP EXPERIENCE
+        </text>
+      </svg>
+    </div>
+
+    <p class="bungee-caption">
+      ※竜神大吊橋をイメージしたオリジナルイラストです。
+    </p>
+
+    <p>
+      人生で一度は挑戦してみたいと思っていたバンジージャンプ。
+      実際に体験してみると、飛び出す直前の恐怖は想像以上でした。
+    </p>
+
+    <p>
+      それでも、勇気を出して一歩踏み出した先には、
+      普段の生活ではなかなか味わえない達成感が待っていました。
+    </p>
+
+    <h4>体験して感じたこと</h4>
+    <ul>
+      <li>飛び出す直前の緊張感と恐怖は想像以上</li>
+      <li>飛び終えた後には大きな達成感があった</li>
+      <li>自分の限界に一歩踏み出せたことが自信につながった</li>
+      <li>普段の生活では味わえない特別な経験になった</li>
+    </ul>
+
+    <h4>恐怖の先にあったもの</h4>
+    <p>
+      怖いと感じることに向き合い、自分の意思で一歩を踏み出す。
+      その経験は、単なるアトラクション以上の意味があるように感じました。
+    </p>
+
+    <p>
+      もちろん、人生の問題がバンジージャンプで解決するわけではありません。
+      それでも、思い切って挑戦できたという経験が、
+      これから何かに立ち向かうときの勇気につながるかもしれません。
+    </p>
+
+    <p>
+      恐怖の先にある達成感。
+      一度きりの人生、挑戦してみてよかったと思える体験でした。
+    </p>
+
+    <p class="note">
+      ※バンジージャンプは安全管理のもとで行われるアクティビティですが、
+      危険が伴います。施設の安全基準や健康条件を確認し、
+      スタッフの説明・指示に必ず従ってください。
+      体調に不安がある場合は無理をせず、参加を控えましょう。
+    </p>
+  </article>
 </section>
 
 </main>
@@ -574,58 +827,94 @@ const parrotColors = [
   { body: "#E6E6E6", wing: "#A8B4BD", belly: "#FFFFFF" }
 ];
 
-// インコのSVGを作成
+// セキセイインコ風のSVGを作成
 function createParrot(color) {
   return `
     <svg viewBox="0 0 100 100"
          xmlns="http://www.w3.org/2000/svg"
          aria-hidden="true">
 
-      <!-- 尾 -->
-      <path d="M35 68 L18 95 L42 83 L49 97 L56 74"
+      <!-- 長い尾 -->
+      <path d="M38 65 L25 99 L42 84 L48 100 L56 73"
             fill="${color.wing}"/>
 
       <!-- 体 -->
-      <ellipse cx="49" cy="59" rx="29" ry="32"
+      <ellipse cx="49" cy="59" rx="28" ry="33"
                fill="${color.body}"/>
 
       <!-- お腹 -->
-      <ellipse cx="56" cy="68" rx="17" ry="21"
+      <ellipse cx="57" cy="68" rx="16" ry="22"
                fill="${color.belly}"/>
 
-      <!-- 羽 -->
-      <path d="M28 55 Q12 61 24 80 Q38 87 48 68 Q42 59 28 55"
+      <!-- 背中と翼の模様 -->
+      <path d="M27 51 Q11 58 20 77 Q29 88 48 72
+               Q43 60 27 51"
             fill="${color.wing}"/>
+
+      <path d="M24 59 Q34 62 42 76
+               M22 67 Q32 69 37 82
+               M30 53 Q39 57 45 68"
+            fill="none" stroke="#26352f"
+            stroke-width="2.2" opacity="0.65"/>
 
       <!-- 頭 -->
-      <circle cx="51" cy="30" r="25"
+      <circle cx="52" cy="30" r="26"
               fill="${color.body}"/>
 
-      <!-- 頭の毛 -->
-      <path d="M37 9 Q34 -1 45 7 Q48 -5 55 6 Q65 1 64 13"
-            fill="${color.wing}"/>
+      <!-- 頭の縞模様 -->
+      <path d="M31 14 Q40 21 42 29
+               M42 7 Q48 16 47 23
+               M55 5 Q59 14 57 20"
+            fill="none" stroke="${color.wing}"
+            stroke-width="3" stroke-linecap="round"/>
 
       <!-- ほっぺ -->
-      <circle cx="35" cy="38" r="7"
+      <circle cx="35" cy="39" r="7"
               fill="#F2A6A0"/>
 
+      <!-- 喉の黒い斑点 -->
+      <g fill="#26352f">
+        <circle cx="42" cy="48" r="2.2"/>
+        <circle cx="51" cy="50" r="2.2"/>
+        <circle cx="60" cy="47" r="2.2"/>
+      </g>
+
       <!-- 目 -->
-      <circle cx="59" cy="27" r="5"
-              fill="#26352F"/>
-      <circle cx="60.5" cy="25.5" r="1.5"
+      <circle cx="61" cy="28" r="5.2"
+              fill="#26352f"/>
+      <circle cx="62.5" cy="26.5" r="1.8"
               fill="white"/>
 
+      <!-- ろう膜 -->
+      <ellipse cx="72" cy="34" rx="5" ry="4"
+               fill="#7c9ed8"/>
+
       <!-- くちばし -->
-      <path d="M73 34 L91 40 L74 47 Q68 42 73 34"
+      <path d="M74 34 L92 40 L75 48
+               Q69 43 74 34"
             fill="#F29A38"/>
-      <path d="M73 47 L84 49 L74 53"
+      <path d="M75 47 L85 50 L75 53"
             fill="#D97728"/>
 
       <!-- 足 -->
-      <path d="M47 87 L45 94 M57 87 L58 94"
-            stroke="#E78B35"
-            stroke-width="4"
+      <path d="M46 86 L44 94 M55 86 L57 94"
+            stroke="#E78B35" stroke-width="4"
             stroke-linecap="round"/>
+
+      <!-- 羽ばたく翼 -->
+      <g class="parrot-wing">
+        <path d="M31 48 Q7 39 8 61
+                 Q11 78 38 77
+                 Q48 64 31 48"
+              fill="${color.wing}"
+              stroke="#26352f" stroke-width="1.2"/>
+
+        <path d="M16 54 Q27 56 36 69
+                 M14 62 Q25 64 32 74
+                 M22 47 Q31 51 39 61"
+              fill="none" stroke="#26352f"
+              stroke-width="2" opacity="0.65"/>
+      </g>
     </svg>
   `;
 }
@@ -656,13 +945,13 @@ document.getElementById("parrotButton").addEventListener("click", function() {
 
   // ボタンの位置を飛行開始地点にする
   const buttonRect = this.getBoundingClientRect();
-  const startX = buttonRect.left + buttonRect.width / 2 - 26;
+  const startX = buttonRect.left + buttonRect.width / 2 - 29;
 
   bird.style.left = startX + "px";
   bird.style.setProperty("--fly-x", flyDistance + "px");
   bird.style.setProperty("--fly-rotate", flyRotate + "deg");
 
-  // 飛ぶ速さも少しずつ変える
+  // 飛ぶ速さをランダムに変える
   const duration = 2.2 + Math.random() * 1.2;
   bird.style.setProperty("--fly-duration", duration + "s");
 
